@@ -1,8 +1,9 @@
 # SinkShift
 
-A ship sinking survival game, played in the browser.
+The S.S. JACKSON is taking on water in a storm. Patch the leaks, crank the pumps, seal the watertight doors and get the passengers to the lifeboats. Keep her afloat until the rescue ship arrives.
 
-The game is **SinkShift**. The repo and folder are named `Jacks-Sinking-Ship`
-for historical reasons — use SinkShift anywhere a person will read it.
+1 or 2 players (Jack & Tuck co-op), three difficulty levels, works with a keyboard or on an iPad.
 
-Open `index.html` in a browser to play. No build step, no dependencies.
+Play: https://dtheeke1.github.io/Jacks-Sinking-Ship/ or open `index.html` in any browser. No install, no build step.
+
+The repo is named `Jacks-Sinking-Ship` for historical reasons. How the game is built is in `CLAUDE.md`.
